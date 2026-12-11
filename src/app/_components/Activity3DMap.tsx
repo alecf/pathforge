@@ -205,7 +205,7 @@ function GroundGrid({
   projection,
 }: GroundGridProps) {
   // Pick a representative point for center lat/lng (midpoint of first activity with data)
-  const sampleActivity = projectedActivities.find((a) => a.points?.length);
+  const sampleActivity = projectedActivities.find((a) => a.points.length);
   const midPoint = sampleActivity
     ? sampleActivity.points[Math.floor(sampleActivity.points.length / 2)]
     : undefined;
@@ -460,7 +460,7 @@ export function Activity3DMap({
   // Key representing the current set of selected activities
   const selectionKey = useMemo(() => {
     return activities
-      .map((a) => a.id?.toString?.() ?? "")
+      .map((a) => a.id.toString())
       .filter(Boolean)
       .sort((x, y) => x.localeCompare(y))
       .join("|");
