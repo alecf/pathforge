@@ -1,6 +1,6 @@
 version: 2
 updates:
-  - package-ecosystem: "npm"
+  - package-ecosystem: "bun"
     directory: "/"
     schedule:
       interval: "weekly"
@@ -8,7 +8,7 @@ updates:
       default-days: 7
     groups:
       # The tRPC packages pin each other as exact peers, so a bump of one
-      # alone fails `npm ci`. Update them together.
+      # alone leaves mismatched peers that break typecheck. Update them together.
       trpc:
         patterns:
           - "@trpc/*"
