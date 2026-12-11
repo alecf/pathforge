@@ -13,15 +13,21 @@
 ## Checks
 
 ```bash
-npm run lint       # biome lint
-npm run typecheck  # tsc --noEmit
-npm test           # vitest run
-npm run build      # next build
+bun install           # dependencies, from bun.lock
+bun run lint          # biome lint
+bun run typecheck     # tsc --noEmit
+bun run test          # vitest run
+bun run build         # next build
 ```
 
-CI runs all four on every pull request. `next.config.js` imports `src/env.js`,
-so the build loads the env schema — set `SKIP_ENV_VALIDATION=true` when running
-it without Strava credentials or a database.
+CI installs with `bun install --frozen-lockfile` and runs the four checks on
+every pull request. `next.config.js` imports `src/env.js`, so the build loads
+the env schema — set `SKIP_ENV_VALIDATION=true` when running it without Strava
+credentials or a database.
+
+Bun is the package manager: add and remove packages with `bun add` /
+`bun remove` and commit `bun.lock`. Run the tests with `bun run test`, not
+`bun test` — that is Bun's own test runner, not Vitest.
 
 Linting is Biome (`biome.json`), not ESLint. Lint fails on warnings too, so a
 rule is either fixed or turned off — suppress a single case with
@@ -37,3 +43,10 @@ Tests that need a database get a real one: `src/test/pglite.ts` boots an
 in-process Postgres (PGlite), applies the migrations in `drizzle/`, and hands
 back a drizzle client. Point `~/server/db` at it with `vi.mock` when the code
 under test imports `db` directly.
+
+## Pull requests
+
+Before opening every pull request, run `/code-review` on the change in a
+fresh subagent — one that has not seen the work, so the review is not anchored
+on the author's reasoning. Fix what it finds, or say in the pull request why a
+finding was left, before opening it.
