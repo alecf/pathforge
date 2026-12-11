@@ -117,11 +117,9 @@ export function ActivityList({
                     {sportTypeTitles[activity.sport_type]} •{" "}
                     {new Date(activity.start_date).toLocaleDateString()}
                   </p>
-                  {activity.distance !== undefined && (
-                    <p className="text-xs text-green-600">
-                      {metersToMiles(activity.distance).toFixed(2)} mi
-                    </p>
-                  )}
+                  <p className="text-xs text-green-600">
+                    {metersToMiles(activity.distance).toFixed(2)} mi
+                  </p>
                 </div>
               </div>
             </label>
