@@ -48,7 +48,7 @@
     "next": "^16.4.6",
     "next-auth": "5.0.0-beta.32",
     "next-themes": "^0.4.6",
-    "postgres": "^4.1.1",
+    "postgres": "^4.2.0",
     "rbush": "^4.0.1",
     "react": "^19.0.0",
     "react-dom": "^19.3.1",
