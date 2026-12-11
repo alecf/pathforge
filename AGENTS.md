@@ -37,3 +37,10 @@ Tests that need a database get a real one: `src/test/pglite.ts` boots an
 in-process Postgres (PGlite), applies the migrations in `drizzle/`, and hands
 back a drizzle client. Point `~/server/db` at it with `vi.mock` when the code
 under test imports `db` directly.
+
+## Pull requests
+
+Before opening every pull request, run `/code-review` on the change in a
+fresh subagent — one that has not seen the work, so the review is not anchored
+on the author's reasoning. Fix what it finds, or say in the pull request why a
+finding was left, before opening it.
