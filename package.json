@@ -6,7 +6,6 @@
   "scripts": {
     "build": "next build",
     "check": "biome lint --error-on-warnings && tsc --noEmit",
-    "codegen": "npx @hey-api/openapi-ts",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit migrate",
     "db:push": "drizzle-kit push",
