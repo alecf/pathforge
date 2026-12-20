@@ -6,6 +6,11 @@ updates:
       interval: "weekly"
     cooldown:
       default-days: 7
+    ignore:
+      # @opennextjs/cloudflare's peer range for next is >=15.5.31 <16 || >=16.5.2,
+      # so 16.4.x is unsupported (it 500s on the preview-props.json manifest).
+      - dependency-name: "next"
+        versions: [">=16.4.0 <16.5.2"]
     groups:
       # The tRPC packages pin each other as exact peers, so a bump of one
       # alone leaves mismatched peers that break typecheck. Update them together.
