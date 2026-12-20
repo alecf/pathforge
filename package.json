@@ -65,7 +65,7 @@
   "devDependencies": {
     "@biomejs/biome": "2.6.10",
     "@cloudflare/workers-types": "^5.20261006.1",
-    "@electric-sql/pglite": "^0.6.1",
+    "@electric-sql/pglite": "^0.6.3",
     "@tailwindcss/postcss": "^4.3.5",
     "@types/delaunator": "^5.1.0",
     "@types/mapbox__polyline": "^1.0.5",
