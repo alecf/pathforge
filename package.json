@@ -29,15 +29,15 @@
     "@mapbox/polyline": "^1.2.1",
     "@opennextjs/cloudflare": "^1.20.9",
     "@radix-ui/react-hover-card": "^1.2.1",
-    "@radix-ui/react-tabs": "^1.2.1",
-    "@radix-ui/react-tooltip": "^1.4.1",
+    "@radix-ui/react-tabs": "^1.2.2",
+    "@radix-ui/react-tooltip": "^1.4.2",
     "@react-three/drei": "^10.7.9",
     "@react-three/fiber": "^9.8.2",
     "@t3-oss/env-nextjs": "^0.13.11",
-    "@tanstack/react-query": "^5.108.4",
-    "@trpc/client": "^11.36.2",
+    "@tanstack/react-query": "^5.108.6",
+    "@trpc/client": "^11.36.5",
     "@trpc/react-query": "^11.35.1",
-    "@trpc/server": "^11.36.2",
+    "@trpc/server": "^11.36.5",
     "@types/d3": "^7.4.3",
     "@types/three": "^0.187.0",
     "class-variance-authority": "^0.7.1",
@@ -69,7 +69,7 @@
     "@tailwindcss/postcss": "^4.3.5",
     "@types/delaunator": "^5.1.0",
     "@types/mapbox__polyline": "^1.0.5",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@types/rbush": "^4.0.0",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
@@ -86,5 +86,5 @@
   "ct3aMetadata": {
     "initVersion": "7.39.3"
   },
-  "packageManager": "bun@1.4.5"
+  "packageManager": "bun@1.5.0"
 }
