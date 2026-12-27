@@ -16,9 +16,9 @@
         "@react-three/fiber": "^9.8.2",
         "@t3-oss/env-nextjs": "^0.13.11",
         "@tanstack/react-query": "^5.108.6",
-        "@trpc/client": "^11.36.14",
-        "@trpc/react-query": "^11.35.1",
-        "@trpc/server": "^11.36.14",
+        "@trpc/client": "^11.37.2",
+        "@trpc/react-query": "^11.37.2",
+        "@trpc/server": "^11.37.2",
         "@types/d3": "^7.4.3",
         "@types/three": "^0.187.0",
         "class-variance-authority": "^0.7.1",
@@ -667,11 +667,11 @@
 
     "@tanstack/react-query": ["@tanstack/react-query@5.108.6", "", { "dependencies": { "@tanstack/query-core": "5.108.6" }, "peerDependencies": { "@types/react": "^18 || ^19", "react": "^18 || ^19" }, "optionalPeers": ["@types/react"] }, "sha512-kPEd8Vx2KoF80G7PhIdTJ3FHGGLtg9lUgIH4E92HlxCCIit8sa3GuKejEo4V2jezU7ebv3rmRuKMinAYXz+jPA=="],
 
-    "@trpc/client": ["@trpc/client@11.36.14", "", { "peerDependencies": { "@trpc/server": "11.36.14", "typescript": ">=5.7.2" } }, "sha512-VCQ6Yp72Qq23TgpWEUgaWMl2Yn9+XUY5XOemvm9Bb3wG9JwSQiV00hbGS0SkoIol7GtE/ZOcZXIIwXbB7s5fxg=="],
+    "@trpc/client": ["@trpc/client@11.37.2", "", { "peerDependencies": { "@trpc/server": "11.37.2", "typescript": ">=5.7.2" } }, "sha512-OjypqhC9UFWAKAkZ0uLHNlnNti7bsClL0rJJb6YAz6igwLY1hWFhCxA81Cf/YIpLjy7L1MlpuwtW164UDxhrnA=="],
 
-    "@trpc/react-query": ["@trpc/react-query@11.35.1", "", { "peerDependencies": { "@tanstack/react-query": "^5.80.3", "@trpc/client": "11.35.1", "@trpc/server": "11.35.1", "react": ">=18.2.0", "typescript": ">=5.7.2" } }, "sha512-qt/ZgEnOWzromWpn0GT7VLLPY84qRnQncvFO6XLJlMF/eLVkbJkqwrm7DU7zPdz9Qj8nKMfKhO0Buz7taiyP0A=="],
+    "@trpc/react-query": ["@trpc/react-query@11.37.2", "", { "peerDependencies": { "@tanstack/react-query": "^5.80.3", "@trpc/client": "11.37.2", "@trpc/server": "11.37.2", "react": ">=18.2.0", "typescript": ">=5.7.2" } }, "sha512-Zfxp3fHN6xgbfKavPXN7wPnpT8sEbBUZaHpTCshlWp9Bu4vkUysOOMXtpMnMnfn/FDVhdgl3RL9oTPZ6JyWrCQ=="],
 
-    "@trpc/server": ["@trpc/server@11.36.14", "", { "peerDependencies": { "@types/aws-lambda": "*", "@types/express": "*", "@types/ws": "*", "fastify": "*", "next": "*", "typescript": ">=5.7.2" }, "optionalPeers": ["@types/aws-lambda", "@types/express", "@types/ws", "fastify", "next"] }, "sha512-Q902FJrSXOtBwlUtymT0t5k0RzgZoub+VFdMrV8llJcp8skKUwWsiFwC9BTHryfKV+NaPzdtNl9hQs+gjetJfQ=="],
+    "@trpc/server": ["@trpc/server@11.37.2", "", { "peerDependencies": { "@types/aws-lambda": "*", "@types/express": "*", "@types/ws": "*", "fastify": "*", "next": "*", "typescript": ">=5.7.2" }, "optionalPeers": ["@types/aws-lambda", "@types/express", "@types/ws", "fastify", "next"] }, "sha512-JiDQhI5lFWBf2x0uBEVFrKCLaaBGMSCBgM92SCOWH11SHcfw57Uh8GUpV9veYQ7r7y17lrIxOachtxE3kPZt5A=="],
 
     "@tsconfig/node18": ["@tsconfig/node18@18.2.8", "", {}, "sha512-bxn9vGVfFpyb0cv2JMvTdcfC16kiJy+4p88Ffi9vb4FAmNvhMiMW4BjMlVGEUvrtgDe9DcxPDAoOAcFJBW96IA=="],
 
